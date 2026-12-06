@@ -1,0 +1,1 @@
+Store experiment configurations here. Record model type, rank, seed, grid size, optimizer, learning rate, batch size, epoch count, and dataset version for every run.
