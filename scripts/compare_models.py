@@ -5,14 +5,21 @@ import numpy as np
 import torch
 import matplotlib.pyplot as plt
 
+import sys
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.data.splits import load_split
 from src.models.build_model import build_model
 
 
 def add_coordinates(x):
     b, h, w, _ = x.shape
 
-    gx = torch.linspace(0, 1, h, device=x.device)
-    gy = torch.linspace(0, 1, w, device=x.device)
+    gx = torch.linspace(1.0 / (h + 1), h / (h + 1), h, device=x.device)
+    gy = torch.linspace(1.0 / (w + 1), w / (w + 1), w, device=x.device)
 
     gx = gx.view(1, h, 1, 1).expand(b, h, w, 1)
     gy = gy.view(1, 1, w, 1).expand(b, h, w, 1)
@@ -46,19 +53,8 @@ def main():
     x = torch.tensor(data["x"], dtype=torch.float32)
     y = torch.tensor(data["y"], dtype=torch.float32)
 
-    # Reproduce the same 80/20 split used during training
-    generator = torch.Generator().manual_seed(42)
-
-    permutation = torch.randperm(
-        len(x),
-        generator=generator
-    )
-
-    n_train = int(0.8 * len(x))
-    val_indices = permutation[n_train:]
-
-    # Select one validation sample
-    sample_index = val_indices[0].item()
+    split = load_split("data/splits/darcy32_seed42.npz")
+    sample_index = int(split["test"][0])
 
     input_sample = x[sample_index:sample_index + 1]
     target = y[sample_index, :, :, 0].numpy()
