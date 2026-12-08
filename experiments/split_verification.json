@@ -1,0 +1,29 @@
+{
+  "darcy32_seed123.npz": {
+    "train": 210,
+    "val": 45,
+    "test": 45,
+    "train_val_disjoint": true,
+    "train_test_disjoint": true,
+    "val_test_disjoint": true,
+    "all_indices_present": true
+  },
+  "darcy32_seed2026.npz": {
+    "train": 210,
+    "val": 45,
+    "test": 45,
+    "train_val_disjoint": true,
+    "train_test_disjoint": true,
+    "val_test_disjoint": true,
+    "all_indices_present": true
+  },
+  "darcy32_seed42.npz": {
+    "train": 210,
+    "val": 45,
+    "test": 45,
+    "train_val_disjoint": true,
+    "train_test_disjoint": true,
+    "val_test_disjoint": true,
+    "all_indices_present": true
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "model": "FNO",
+    "rank": null,
+    "seeds": 3,
+    "seed_values": [
+      42,
+      123,
+      2026
+    ],
+    "test_relative_l2_mean": 0.09828414249199409,
+    "test_relative_l2_std": 0.0037887184838997366,
+    "test_mse_mean": 1.841493672314014e-05,
+    "test_mse_std": 2.3742394849488918e-06,
+    "trainable_parameters": 176993,
+    "parameter_reduction_percent": 0.0,
+    "checkpoint_bytes_mean": 1377526.3333333333,
+    "checkpoint_bytes_std": 36.950417228136054,
+    "inference_seconds_per_sample_mean": 0.0036658210410678294,
+    "inference_seconds_per_sample_std": 0.0004630844240560187,
+    "training_seconds_mean": 81.12900463332578,
+    "training_seconds_std": 11.244552741842783
+  },
+  {
+    "model": "TFNO",
+    "rank": 0.01,
+    "seeds": 3,
+    "seed_values": [
+      42,
+      123,
+      2026
+    ],
+    "test_relative_l2_mean": 0.14226548037043324,
+    "test_relative_l2_std": 0.0034121827450636624,
+    "test_mse_mean": 3.653677849123832e-05,
+    "test_mse_std": 2.699471777836263e-06,
+    "trainable_parameters": 14885,
+    "parameter_reduction_percent": 91.59006288384286,
+    "checkpoint_bytes_mean": 84438.33333333333,
+    "checkpoint_bytes_std": 36.950417228136054,
+    "inference_seconds_per_sample_mean": 0.0037766018749001277,
+    "inference_seconds_per_sample_std": 0.00014605471364852152,
+    "training_seconds_mean": 90.50250569998752,
+    "training_seconds_std": 18.693454938026278
+  },
+  {
+    "model": "TFNO",
+    "rank": 0.05,
+    "seeds": 3,
+    "seed_values": [
+      42,
+      123,
+      2026
+    ],
+    "test_relative_l2_mean": 0.12536994715531666,
+    "test_relative_l2_std": 0.0019678070466322187,
+    "test_mse_mean": 2.9192523369500927e-05,
+    "test_mse_std": 1.927879808801879e-06,
+    "trainable_parameters": 20673,
+    "parameter_reduction_percent": 88.31987705728476,
+    "checkpoint_bytes_mean": 130817.0,
+    "checkpoint_bytes_std": 0.0,
+    "inference_seconds_per_sample_mean": 0.0032865966658088535,
+    "inference_seconds_per_sample_std": 0.0007053974383600983,
+    "training_seconds_mean": 81.6005940666267,
+    "training_seconds_std": 10.960661298253005
+  },
+  {
+    "model": "TFNO",
+    "rank": 0.1,
+    "seeds": 3,
+    "seed_values": [
+      42,
+      123,
+      2026
+    ],
+    "test_relative_l2_mean": 0.11390077747680523,
+    "test_relative_l2_std": 0.002949491208845341,
+    "test_mse_mean": 2.4212920430323316e-05,
+    "test_mse_std": 2.0501758677124768e-06,
+    "trainable_parameters": 31565,
+    "parameter_reduction_percent": 82.16596136570374,
+    "checkpoint_bytes_mean": 217857.0,
+    "checkpoint_bytes_std": 0.0,
+    "inference_seconds_per_sample_mean": 0.0030436722920664273,
+    "inference_seconds_per_sample_std": 0.000481116278360635,
+    "training_seconds_mean": 82.24202253331896,
+    "training_seconds_std": 3.6230346612124285
+  },
+  {
+    "model": "TFNO",
+    "rank": 0.2,
+    "seeds": 3,
+    "seed_values": [
+      42,
+      123,
+      2026
+    ],
+    "test_relative_l2_mean": 0.11045023677525696,
+    "test_relative_l2_std": 0.0016447687680849722,
+    "test_mse_mean": 2.3066137775997587e-05,
+    "test_mse_std": 1.6411108635442877e-06,
+    "trainable_parameters": 42493,
+    "parameter_reduction_percent": 75.99170588667349,
+    "checkpoint_bytes_mean": 305153.0,
+    "checkpoint_bytes_std": 0.0,
+    "inference_seconds_per_sample_mean": 0.004454079375136644,
+    "inference_seconds_per_sample_std": 0.0009965542918860756,
+    "training_seconds_mean": 103.22772336661971,
+    "training_seconds_std": 12.116294587648238
+  }
+]
